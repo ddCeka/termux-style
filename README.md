@@ -90,7 +90,7 @@ Choose an option:
 
 ### Features
 
-+ 1100+ color-schemes.
++ 1400+ color-schemes.
 + 22 premade dircolors color-schemes.
 + 20 Nerd patched fonts and more.
 + Randomly change color-schemes.
